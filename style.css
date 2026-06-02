@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    padding:0;
+}
+.third{
+    display: flex;
+    gap: 21px;
+    padding: 30px;
+    justify-content: center;
+}
+.Title{
+    background-color: rgb(74, 74, 220);
+    text-align:center;
+    color: white;
+    object-fit: cover;
+    padding: 10px;
+}
+.banner img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.Puppy1 {
+    width: 295px;
+    height: 310px;
+}
+.Puppy2 {
+    width: 295px;
+    height: 310px;
+}
+.missing{
+    box-sizing: border-box;
+    background-color: rgb(255, 136, 136);
+    width: 295px;
+    height: 310px;
+    text-align: center;
+    padding: 80px;
+}
+.Puppy1 img, .Puppy2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.sect{
+    text-align: center;
+    padding: 20px;
+}
+.fifth{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    padding: 30px;
+}
+.footer{
+    box-sizing: border-box;
+    background-color: rgb(74, 74, 220);
+    text-align: center;
+    color: white;
+    padding: 30px;
+    height: 100px;
+}
